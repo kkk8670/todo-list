@@ -16,6 +16,7 @@ frontend-react/
 │   │   │   └── TodoFilter.jsx
 │   │   ├── Layout/
 │   │   │   ├── Header.jsx
+│   │   │   ├── MainLayout.jsx
 │   │   │   ├── Sidebar.jsx
 │   │   │   └── Footer.jsx
 │   │   └── common/
@@ -37,7 +38,7 @@ frontend-react/
 │   ├── utils/
 │   │   ├── validators.js      # 【知识点：XSS防护】
 │   │   ├── errorHandler.js
-│   │   └── storage.js
+│   │   └── constants.js
 │   ├── styles/
 │   │   ├── global.css
 │   │   ├── variables.css
@@ -55,3 +56,6 @@ frontend-react/
 ├── vite.config.js
 └── .env
 ```
+
+Vite 的环境变量必须以 VITE_ 开头
+通过 import.meta.env.VITE_API_BASE_URL 访问

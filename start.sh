@@ -25,10 +25,10 @@ show_menu() {
   echo "  4) 重置数据库（清空所有数据）"
   echo ""
   echo -e "${GREEN}后端服务:${NC}"
-  echo "  5) 启动 Node.js 后端 (端口 5001)"
-  echo "  6) 启动 Python/FastAPI 后端 (端口 5000)"
-  echo "  7) 启动 Go 后端 (端口 5002)"
-  echo "  8) 启动 Java 后端 (端口 5003)"
+  echo "  5) 启动 Node.js 后端 (端口 8001)"
+  echo "  6) 启动 Python/FastAPI 后端 (端口 8000)"
+  echo "  7) 启动 Go 后端 (端口 8002)"
+  echo "  8) 启动 Java 后端 (端口 8003)"
   echo ""
   echo -e "${GREEN}前端服务:${NC}"
   echo "  9) 启动 React 前端 (端口 5173)"
@@ -53,7 +53,7 @@ start_database() {
   echo -e "数据库地址: localhost:5432"
   echo -e "数据库名: todo_app"
   echo -e "用户名: todo_user"
-  echo -e "密码: todo_password_2024"
+  echo -e "密码: todo_password"
 }
 
 # 停止数据库
@@ -127,9 +127,9 @@ FRONTEND_URL=${FRONTEND_URL}
 EOF
   
   # 启动服务
-  uvicorn app.main:app --reload --host 0.0.0.0 --port 5000 &
-  echo -e "${GREEN}✅ Python/FastAPI 后端已启动 (http://localhost:5000)${NC}"
-  echo -e "${BLUE}📚 API文档: http://localhost:5000/docs${NC}"
+  uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 &
+  echo -e "${GREEN}✅ Python/FastAPI 后端已启动 (http://localhost:8000)${NC}"
+  echo -e "${BLUE}📚 API文档: http://localhost:8000/docs${NC}"
   cd ..
 }
 

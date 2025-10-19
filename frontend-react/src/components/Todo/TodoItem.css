@@ -1,0 +1,103 @@
+/**
+ * Todo 项样式
+ * 
+ * 知识点：卡片式设计、Flexbox布局
+ */
+
+.todo-item {
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    transition: box-shadow var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.todo-item:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.todo-item-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.todo-item-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+}
+
+.todo-item-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin: 0;
+    flex: 1;
+}
+
+.todo-item-badges {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--border-radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.todo-category {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.todo-item-description {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    margin: var(--spacing-sm) 0;
+    line-height: 1.6;
+}
+
+.todo-item-due-date {
+    font-size: var(--font-size-sm);
+    color: var(--color-warning);
+    margin: var(--spacing-sm) 0;
+}
+
+.todo-item-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-md);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--color-border);
+}
+
+.todo-item-meta {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-disabled);
+    margin-top: var(--spacing-sm);
+}
+
+/* 响应式 */
+@media (max-width: 640px) {
+    .todo-item-title-row {
+        flex-direction: column;
+    }
+
+    .todo-item-actions {
+        flex-wrap: wrap;
+    }
+
+    .todo-item-actions button {
+        flex: 1;
+        min-width: 80px;
+    }
+}
